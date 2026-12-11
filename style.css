@@ -1,0 +1,154 @@
+  *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background: whitesmoke;
+}
+  /* nashqada qaybta header ka */
+.header{
+   width: 100%;
+   height: 80px;
+   background-color: lightgray;
+}
+.header img{
+    width: 13%;
+    margin-left: 200px;
+    margin-top: 15px;
+
+}
+/* nashqada qaybta navigation nar ka  */
+.nav{
+    height: 50px;
+    width: 100%;
+    background-color: darkblue;
+    padding-left: 200px;
+    padding-top: 10px;
+}
+.nav a{
+    color: white;
+    font-size: 22px;
+    text-decoration: none;
+    margin-right: 25px;
+}
+.nav a:hover{
+    color: red;
+    text-decoration: underline;
+}
+/*nashqada qaybta content section*/
+.content{
+    width: 100%;
+    height: 400px;
+    margin-top: 100px auto;
+    background-color: whitesmoke;
+}
+.left{
+    width: 70%;
+    float: left;
+}
+.right{
+    width: 30%;
+    float: right;
+}
+.post{
+    width: 80%;
+    margin: 20px auto;
+}
+.post img{
+    width: 100%;
+}
+.post a{
+color: black;
+text-decoration: none;
+}
+.post h1:hover{
+    text-decoration:underline;
+
+}
+.right a{
+text-decoration: none;
+color: black;
+
+}
+.right h3{
+background-color:lightgray ;
+padding: 15px;
+
+
+}
+.right a:hover{
+text-decoration: underline;
+
+
+
+}
+
+.footer{
+width: 100%;
+height: 300px; 
+background-color: darkblue;
+clear: both;
+}
+.middle{
+width: 80%;
+height: 170px;
+margin: 0 auto;
+color: white;
+padding: 5px
+
+
+
+}
+.copyright{
+
+width: 100%;
+height: 50px;
+background-color: darkred;
+text-align: center;
+color: white;
+padding-top: 10px;
+
+
+}
+
+/*mobile responsive layout*/
+
+@media screen and ( max-width: 431px){
+.left{    width:100%
+ }
+
+.post{
+
+    width: 100%;
+}
+.header img{
+    width: 35%;
+    margin-left: -1px;
+}
+
+
+
+.post h1{
+font-size: 20px;
+}
+.right{
+    width: 100%;
+}
+
+.nav{
+height: 150px;
+
+}
+
+.nav a{
+display: block;
+margin-left: -180px;
+
+}
+
+
+}
+
+
+
